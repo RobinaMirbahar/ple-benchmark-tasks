@@ -1,0 +1,7 @@
+[task]
+name = "electrical-dc-feeder-audit"
+timeout_sec = 3600
+
+[resources]
+cpus = 2
+memory_mb = 4096

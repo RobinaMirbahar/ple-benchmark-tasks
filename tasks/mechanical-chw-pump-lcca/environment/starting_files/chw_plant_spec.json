@@ -1,0 +1,16 @@
+{
+  "design_cooling_tons": 1200,
+  "delta_t_f": 12.0,
+  "pipe_friction_ft_per_100ft": 2.4,
+  "equivalent_pipe_length_ft": 1450,
+  "chiller_evap_drop_ft": 18.0,
+  "ahu_coil_and_valve_drop_ft": 24.0,
+  "safety_factor_head": 1.1,
+  "pump_efficiency": 0.78,
+  "motor_efficiency": 0.94,
+  "operating_hours_per_year": 6500,
+  "avg_part_load_power_fraction": 0.55,
+  "electricity_rate_usd_per_kwh": 0.14,
+  "analysis_years": 15,
+  "discount_rate": 0.06
+}

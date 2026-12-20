@@ -1,0 +1,4 @@
+feeder_id,load_kva,voltage_ll_v,power_factor,length_ft,ambient_c,conductors_in_raceway,conductor_material,insulation_c
+F-101,450,480,0.92,280,40,6,Cu,75
+F-102,620,480,0.95,350,45,3,Cu,75
+F-103,310,480,0.90,210,35,9,Cu,75

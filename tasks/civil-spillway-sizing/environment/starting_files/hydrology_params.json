@@ -1,0 +1,10 @@
+{
+  "drainage_area_acres": 48.0,
+  "runoff_coeff_C": 0.72,
+  "rainfall_intensity_in_hr": 5.8,
+  "weir_coeff_Cw": 2.85,
+  "crest_elevation_ft": 412.0,
+  "top_of_embankment_ft": 415.0,
+  "min_freeboard_ft": 1.0,
+  "proposed_weir_length_ft": 22.0
+}

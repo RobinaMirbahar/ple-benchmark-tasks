@@ -1,0 +1,12 @@
+RFI-004 (Electrical EOR Response — Rev 2):
+1. Feeder F-102 length was revised from 350 ft to 420 ft due to data-hall column offset.
+2. All continuous data-center loads require 125% NEC 215.2(A)(1) minimum ampacity sizing.
+3. Maximum allowable feeder voltage drop is 3.0% (three-phase: Vd = sqrt(3) * I * L * R_eff / 1000).
+4. Use NEC Table 310.15(B)(1) ambient correction (75C Cu): 35C=0.94, 40C=0.88, 45C=0.82.
+5. Use NEC Table 310.15(C)(1) bundling adjustment: <=3=1.00, 4-6=0.80, 7-9=0.70.
+6. Standard 75C Cu ampacities (A) and AC resistance (Ohm/kft):
+   250 kcmil: 255 A, 0.052 Ohm/kft
+   350 kcmil: 310 A, 0.038 Ohm/kft
+   500 kcmil: 380 A, 0.027 Ohm/kft
+   600 kcmil: 420 A, 0.023 Ohm/kft
+   Parallel sets (2x, 3x, 4x) of the same conductor size are permitted; divide R_eff by number of parallel sets.
